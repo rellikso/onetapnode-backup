@@ -1,0 +1,2654 @@
+{
+  "openrouter": {
+    "type": "openai",
+    "base_url": "https://openrouter.ai/api/v1",
+    "models": [
+      {
+        "id": "x-ai/grok-4-fast:free",
+        "name": "xAI: Grok 4 Fast (free)"
+      },
+      {
+        "id": "alibaba/tongyi-deepresearch-30b-a3b:free",
+        "name": "Tongyi DeepResearch 30B A3B (free)"
+      },
+      {
+        "id": "meituan/longcat-flash-chat:free",
+        "name": "Meituan: LongCat Flash Chat (free)"
+      },
+      {
+        "id": "nvidia/nemotron-nano-9b-v2:free",
+        "name": "NVIDIA: Nemotron Nano 9B V2 (free)"
+      },
+      {
+        "id": "deepseek/deepseek-chat-v3.1:free",
+        "name": "DeepSeek: DeepSeek V3.1 (free)"
+      },
+      {
+        "id": "openai/gpt-oss-20b:free",
+        "name": "OpenAI: gpt-oss-20b (free)"
+      },
+      {
+        "id": "z-ai/glm-4.5-air:free",
+        "name": "Z.AI: GLM 4.5 Air (free)"
+      },
+      {
+        "id": "qwen/qwen3-coder:free",
+        "name": "Qwen: Qwen3 Coder 480B A35B (free)"
+      },
+      {
+        "id": "moonshotai/kimi-k2:free",
+        "name": "MoonshotAI: Kimi K2 0711 (free)"
+      },
+      {
+        "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition:free",
+        "name": "Venice: Uncensored (free)"
+      },
+      {
+        "id": "google/gemma-3n-e2b-it:free",
+        "name": "Google: Gemma 3n 2B (free)"
+      },
+      {
+        "id": "tencent/hunyuan-a13b-instruct:free",
+        "name": "Tencent: Hunyuan A13B Instruct (free)"
+      },
+      {
+        "id": "tngtech/deepseek-r1t2-chimera:free",
+        "name": "TNG: DeepSeek R1T2 Chimera (free)"
+      },
+      {
+        "id": "mistralai/mistral-small-3.2-24b-instruct:free",
+        "name": "Mistral: Mistral Small 3.2 24B (free)"
+      },
+      {
+        "id": "moonshotai/kimi-dev-72b:free",
+        "name": "MoonshotAI: Kimi Dev 72B (free)"
+      },
+      {
+        "id": "deepseek/deepseek-r1-0528-qwen3-8b:free",
+        "name": "DeepSeek: Deepseek R1 0528 Qwen3 8B (free)"
+      },
+      {
+        "id": "deepseek/deepseek-r1-0528:free",
+        "name": "DeepSeek: R1 0528 (free)"
+      },
+      {
+        "id": "mistralai/devstral-small-2505:free",
+        "name": "Mistral: Devstral Small 2505 (free)"
+      },
+      {
+        "id": "google/gemma-3n-e4b-it:free",
+        "name": "Google: Gemma 3n 4B (free)"
+      },
+      {
+        "id": "meta-llama/llama-3.3-8b-instruct:free",
+        "name": "Meta: Llama 3.3 8B Instruct (free)"
+      },
+      {
+        "id": "qwen/qwen3-4b:free",
+        "name": "Qwen: Qwen3 4B (free)"
+      },
+      {
+        "id": "qwen/qwen3-30b-a3b:free",
+        "name": "Qwen: Qwen3 30B A3B (free)"
+      },
+      {
+        "id": "qwen/qwen3-8b:free",
+        "name": "Qwen: Qwen3 8B (free)"
+      },
+      {
+        "id": "qwen/qwen3-14b:free",
+        "name": "Qwen: Qwen3 14B (free)"
+      },
+      {
+        "id": "qwen/qwen3-235b-a22b:free",
+        "name": "Qwen: Qwen3 235B A22B (free)"
+      },
+      {
+        "id": "tngtech/deepseek-r1t-chimera:free",
+        "name": "TNG: DeepSeek R1T Chimera (free)"
+      },
+      {
+        "id": "microsoft/mai-ds-r1:free",
+        "name": "Microsoft: MAI DS R1 (free)"
+      },
+      {
+        "id": "shisa-ai/shisa-v2-llama3.3-70b:free",
+        "name": "Shisa AI: Shisa V2 Llama 3.3 70B  (free)"
+      },
+      {
+        "id": "arliai/qwq-32b-arliai-rpr-v1:free",
+        "name": "ArliAI: QwQ 32B RpR v1 (free)"
+      },
+      {
+        "id": "agentica-org/deepcoder-14b-preview:free",
+        "name": "Agentica: Deepcoder 14B Preview (free)"
+      },
+      {
+        "id": "moonshotai/kimi-vl-a3b-thinking:free",
+        "name": "MoonshotAI: Kimi VL A3B Thinking (free)"
+      },
+      {
+        "id": "meta-llama/llama-4-maverick:free",
+        "name": "Meta: Llama 4 Maverick (free)"
+      },
+      {
+        "id": "meta-llama/llama-4-scout:free",
+        "name": "Meta: Llama 4 Scout (free)"
+      },
+      {
+        "id": "qwen/qwen2.5-vl-32b-instruct:free",
+        "name": "Qwen: Qwen2.5 VL 32B Instruct (free)"
+      },
+      {
+        "id": "deepseek/deepseek-chat-v3-0324:free",
+        "name": "DeepSeek: DeepSeek V3 0324 (free)"
+      },
+      {
+        "id": "mistralai/mistral-small-3.1-24b-instruct:free",
+        "name": "Mistral: Mistral Small 3.1 24B (free)"
+      },
+      {
+        "id": "google/gemma-3-4b-it:free",
+        "name": "Google: Gemma 3 4B (free)"
+      },
+      {
+        "id": "google/gemma-3-12b-it:free",
+        "name": "Google: Gemma 3 12B (free)"
+      },
+      {
+        "id": "google/gemma-3-27b-it:free",
+        "name": "Google: Gemma 3 27B (free)"
+      },
+      {
+        "id": "nousresearch/deephermes-3-llama-3-8b-preview:free",
+        "name": "Nous: DeepHermes 3 Llama 3 8B Preview (free)"
+      },
+      {
+        "id": "cognitivecomputations/dolphin3.0-r1-mistral-24b:free",
+        "name": "Dolphin3.0 R1 Mistral 24B (free)"
+      },
+      {
+        "id": "cognitivecomputations/dolphin3.0-mistral-24b:free",
+        "name": "Dolphin3.0 Mistral 24B (free)"
+      },
+      {
+        "id": "qwen/qwen2.5-vl-72b-instruct:free",
+        "name": "Qwen: Qwen2.5 VL 72B Instruct (free)"
+      },
+      {
+        "id": "mistralai/mistral-small-24b-instruct-2501:free",
+        "name": "Mistral: Mistral Small 3 (free)"
+      },
+      {
+        "id": "deepseek/deepseek-r1-distill-llama-70b:free",
+        "name": "DeepSeek: R1 Distill Llama 70B (free)"
+      },
+      {
+        "id": "deepseek/deepseek-r1:free",
+        "name": "DeepSeek: R1 (free)"
+      },
+      {
+        "id": "google/gemini-2.0-flash-exp:free",
+        "name": "Google: Gemini 2.0 Flash Experimental (free)"
+      },
+      {
+        "id": "meta-llama/llama-3.3-70b-instruct:free",
+        "name": "Meta: Llama 3.3 70B Instruct (free)"
+      },
+      {
+        "id": "qwen/qwen-2.5-coder-32b-instruct:free",
+        "name": "Qwen2.5 Coder 32B Instruct (free)"
+      },
+      {
+        "id": "meta-llama/llama-3.2-3b-instruct:free",
+        "name": "Meta: Llama 3.2 3B Instruct (free)"
+      },
+      {
+        "id": "qwen/qwen-2.5-72b-instruct:free",
+        "name": "Qwen2.5 72B Instruct (free)"
+      },
+      {
+        "id": "mistralai/mistral-nemo:free",
+        "name": "Mistral: Mistral Nemo (free)"
+      },
+      {
+        "id": "google/gemma-2-9b-it:free",
+        "name": "Google: Gemma 2 9B (free)"
+      },
+      {
+        "id": "mistralai/mistral-7b-instruct:free",
+        "name": "Mistral: Mistral 7B Instruct (free)"
+      }
+    ]
+  },
+  "huggingface": {
+    "type": "hf",
+    "base_url": "https://huggingface.co/api",
+    "models": [
+      {
+        "id": "deepseek-ai/DeepSeek-V3.2-Exp",
+        "name": "deepseek-ai/DeepSeek-V3.2-Exp"
+      },
+      {
+        "id": "zai-org/GLM-4.6",
+        "name": "zai-org/GLM-4.6"
+      },
+      {
+        "id": "inclusionAI/Ring-1T-preview",
+        "name": "inclusionAI/Ring-1T-preview"
+      },
+      {
+        "id": "ServiceNow-AI/Apriel-1.5-15b-Thinker",
+        "name": "ServiceNow-AI/Apriel-1.5-15b-Thinker"
+      },
+      {
+        "id": "eddy1111111/WAN22.XX_Palingenesis",
+        "name": "eddy1111111/WAN22.XX_Palingenesis"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-Animate-14B",
+        "name": "Wan-AI/Wan2.2-Animate-14B"
+      },
+      {
+        "id": "Qwen/Qwen-Image-Edit-2509",
+        "name": "Qwen/Qwen-Image-Edit-2509"
+      },
+      {
+        "id": "ibm-granite/granite-docling-258M",
+        "name": "ibm-granite/granite-docling-258M"
+      },
+      {
+        "id": "ByteDance/lynx",
+        "name": "ByteDance/lynx"
+      },
+      {
+        "id": "inclusionAI/Ring-flash-linear-2.0",
+        "name": "inclusionAI/Ring-flash-linear-2.0"
+      },
+      {
+        "id": "inclusionAI/Ring-mini-linear-2.0",
+        "name": "inclusionAI/Ring-mini-linear-2.0"
+      },
+      {
+        "id": "QuantStack/Qwen-Image-Edit-2509-GGUF",
+        "name": "QuantStack/Qwen-Image-Edit-2509-GGUF"
+      },
+      {
+        "id": "neuphonic/neutts-air",
+        "name": "neuphonic/neutts-air"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3.1-Terminus",
+        "name": "deepseek-ai/DeepSeek-V3.1-Terminus"
+      },
+      {
+        "id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+        "name": "Qwen/Qwen3-VL-235B-A22B-Instruct"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-small",
+        "name": "ibm-granite/granite-4.0-h-small"
+      },
+      {
+        "id": "Qwen/Qwen3-VL-235B-A22B-Thinking",
+        "name": "Qwen/Qwen3-VL-235B-A22B-Thinking"
+      },
+      {
+        "id": "nunchaku-tech/nunchaku-qwen-image-edit-2509",
+        "name": "nunchaku-tech/nunchaku-qwen-image-edit-2509"
+      },
+      {
+        "id": "microsoft/VibeVoice-1.5B",
+        "name": "microsoft/VibeVoice-1.5B"
+      },
+      {
+        "id": "unsloth/GLM-4.6-GGUF",
+        "name": "unsloth/GLM-4.6-GGUF"
+      },
+      {
+        "id": "openai/gpt-oss-20b",
+        "name": "openai/gpt-oss-20b"
+      },
+      {
+        "id": "openai/gpt-oss-120b",
+        "name": "openai/gpt-oss-120b"
+      },
+      {
+        "id": "Qwen/Qwen-Image-Edit",
+        "name": "Qwen/Qwen-Image-Edit"
+      },
+      {
+        "id": "Shekswess/trlm-135m",
+        "name": "Shekswess/trlm-135m"
+      },
+      {
+        "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+        "name": "Qwen/Qwen3-Next-80B-A3B-Instruct"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-micro",
+        "name": "ibm-granite/granite-4.0-micro"
+      },
+      {
+        "id": "FabioSarracino/VibeVoice-Large-Q8",
+        "name": "FabioSarracino/VibeVoice-Large-Q8"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-I2V-A14B",
+        "name": "Wan-AI/Wan2.2-I2V-A14B"
+      },
+      {
+        "id": "google/timesfm-2.5-200m-pytorch",
+        "name": "google/timesfm-2.5-200m-pytorch"
+      },
+      {
+        "id": "IndexTeam/IndexTTS-2",
+        "name": "IndexTeam/IndexTTS-2"
+      },
+      {
+        "id": "lightx2v/Wan2.2-Lightning",
+        "name": "lightx2v/Wan2.2-Lightning"
+      },
+      {
+        "id": "pyannote/speaker-diarization-3.1",
+        "name": "pyannote/speaker-diarization-3.1"
+      },
+      {
+        "id": "openbmb/VoxCPM-0.5B",
+        "name": "openbmb/VoxCPM-0.5B"
+      },
+      {
+        "id": "Alibaba-NLP/Tongyi-DeepResearch-30B-A3B",
+        "name": "Alibaba-NLP/Tongyi-DeepResearch-30B-A3B"
+      },
+      {
+        "id": "internlm/CapRL-3B",
+        "name": "internlm/CapRL-3B"
+      },
+      {
+        "id": "hexgrad/Kokoro-82M",
+        "name": "hexgrad/Kokoro-82M"
+      },
+      {
+        "id": "mistralai/Magistral-Small-2509",
+        "name": "mistralai/Magistral-Small-2509"
+      },
+      {
+        "id": "sentence-transformers/all-MiniLM-L6-v2",
+        "name": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      {
+        "id": "mistralai/Mistral-7B-Instruct-v0.3",
+        "name": "mistralai/Mistral-7B-Instruct-v0.3"
+      },
+      {
+        "id": "openai/whisper-large-v3",
+        "name": "openai/whisper-large-v3"
+      },
+      {
+        "id": "lightx2v/Qwen-Image-Lightning",
+        "name": "lightx2v/Qwen-Image-Lightning"
+      },
+      {
+        "id": "black-forest-labs/FLUX.1-schnell",
+        "name": "black-forest-labs/FLUX.1-schnell"
+      },
+      {
+        "id": "rednote-hilab/dots.ocr",
+        "name": "rednote-hilab/dots.ocr"
+      },
+      {
+        "id": "Qwen/Qwen-Image",
+        "name": "Qwen/Qwen-Image"
+      },
+      {
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "name": "Qwen/Qwen3-4B-Instruct-2507"
+      },
+      {
+        "id": "inclusionAI/Ring-flash-2.0",
+        "name": "inclusionAI/Ring-flash-2.0"
+      },
+      {
+        "id": "KaLM-Embedding/KaLM-embedding-multilingual-mini-instruct-v2.5",
+        "name": "KaLM-Embedding/KaLM-embedding-multilingual-mini-instruct-v2.5"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-tiny",
+        "name": "ibm-granite/granite-4.0-h-tiny"
+      },
+      {
+        "id": "OPPOer/Qwen-Image-Edit-Pruning",
+        "name": "OPPOer/Qwen-Image-Edit-Pruning"
+      },
+      {
+        "id": "zai-org/GLM-4.6-FP8",
+        "name": "zai-org/GLM-4.6-FP8"
+      },
+      {
+        "id": "racineai/CU-1",
+        "name": "racineai/CU-1"
+      },
+      {
+        "id": "Qwen/Qwen3-8B",
+        "name": "Qwen/Qwen3-8B"
+      },
+      {
+        "id": "inclusionAI/Ming-UniVision-16B-A3B",
+        "name": "inclusionAI/Ming-UniVision-16B-A3B"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-TI2V-5B",
+        "name": "Wan-AI/Wan2.2-TI2V-5B"
+      },
+      {
+        "id": "zai-org/GLM-4.5",
+        "name": "zai-org/GLM-4.5"
+      },
+      {
+        "id": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
+        "name": "Comfy-Org/Qwen-Image-Edit_ComfyUI"
+      },
+      {
+        "id": "eddy1111111/Revolution_T5_enc_wan",
+        "name": "eddy1111111/Revolution_T5_enc_wan"
+      },
+      {
+        "id": "nineninesix/kani-tts-370m",
+        "name": "nineninesix/kani-tts-370m"
+      },
+      {
+        "id": "htdong/Wan-Alpha_ComfyUI",
+        "name": "htdong/Wan-Alpha_ComfyUI"
+      },
+      {
+        "id": "ResembleAI/chatterbox",
+        "name": "ResembleAI/chatterbox"
+      },
+      {
+        "id": "Qwen/Qwen3-0.6B",
+        "name": "Qwen/Qwen3-0.6B"
+      },
+      {
+        "id": "DavidAU/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf",
+        "name": "DavidAU/OpenAi-GPT-oss-20b-abliterated-uncensored-NEO-Imatrix-gguf"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1",
+        "name": "deepseek-ai/DeepSeek-R1"
+      },
+      {
+        "id": "Kijai/WanVideo_comfy_fp8_scaled",
+        "name": "Kijai/WanVideo_comfy_fp8_scaled"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-micro",
+        "name": "ibm-granite/granite-4.0-h-micro"
+      },
+      {
+        "id": "htdong/Wan-Alpha",
+        "name": "htdong/Wan-Alpha"
+      },
+      {
+        "id": "unsloth/granite-4.0-h-small-GGUF",
+        "name": "unsloth/granite-4.0-h-small-GGUF"
+      },
+      {
+        "id": "BAAI/bge-m3",
+        "name": "BAAI/bge-m3"
+      },
+      {
+        "id": "Qwen/Qwen3-Embedding-0.6B",
+        "name": "Qwen/Qwen3-Embedding-0.6B"
+      },
+      {
+        "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
+        "name": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+      },
+      {
+        "id": "QuantStack/Wan2.2-Animate-14B-GGUF",
+        "name": "QuantStack/Wan2.2-Animate-14B-GGUF"
+      },
+      {
+        "id": "knowledgator/gliner-pii-large-v1.0",
+        "name": "knowledgator/gliner-pii-large-v1.0"
+      },
+      {
+        "id": "Qwen/Qwen2.5-VL-7B-Instruct",
+        "name": "Qwen/Qwen2.5-VL-7B-Instruct"
+      },
+      {
+        "id": "zai-org/GLM-4.5-Air",
+        "name": "zai-org/GLM-4.5-Air"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-small-base",
+        "name": "ibm-granite/granite-4.0-h-small-base"
+      },
+      {
+        "id": "calcuis/qwen-image-edit-plus-gguf",
+        "name": "calcuis/qwen-image-edit-plus-gguf"
+      },
+      {
+        "id": "tencent/Youtu-Embedding",
+        "name": "tencent/Youtu-Embedding"
+      },
+      {
+        "id": "HuggingFaceTB/SmolLM3-3B",
+        "name": "HuggingFaceTB/SmolLM3-3B"
+      },
+      {
+        "id": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+        "name": "unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF"
+      },
+      {
+        "id": "swiss-ai/Apertus-8B-Instruct-2509",
+        "name": "swiss-ai/Apertus-8B-Instruct-2509"
+      },
+      {
+        "id": "W2GenAI/LucidFlux",
+        "name": "W2GenAI/LucidFlux"
+      },
+      {
+        "id": "inclusionAI/Ring-mini-2.0",
+        "name": "inclusionAI/Ring-mini-2.0"
+      },
+      {
+        "id": "Qwen/Qwen3-4B-SafeRL",
+        "name": "Qwen/Qwen3-4B-SafeRL"
+      },
+      {
+        "id": "eddy1111111/IceCannon",
+        "name": "eddy1111111/IceCannon"
+      },
+      {
+        "id": "ai-sage/Giga-Embeddings-instruct",
+        "name": "ai-sage/Giga-Embeddings-instruct"
+      },
+      {
+        "id": "dphn/Dolphin-Mistral-24B-Venice-Edition",
+        "name": "dphn/Dolphin-Mistral-24B-Venice-Edition"
+      },
+      {
+        "id": "Kwaipilot/HiPO-8B",
+        "name": "Kwaipilot/HiPO-8B"
+      },
+      {
+        "id": "ubergarm/GLM-4.6-GGUF",
+        "name": "ubergarm/GLM-4.6-GGUF"
+      },
+      {
+        "id": "unsloth/Apriel-1.5-15b-Thinker-GGUF",
+        "name": "unsloth/Apriel-1.5-15b-Thinker-GGUF"
+      },
+      {
+        "id": "rhasspy/piper-voices",
+        "name": "rhasspy/piper-voices"
+      },
+      {
+        "id": "pyannote/segmentation-3.0",
+        "name": "pyannote/segmentation-3.0"
+      },
+      {
+        "id": "openai/whisper-large-v3-turbo",
+        "name": "openai/whisper-large-v3-turbo"
+      },
+      {
+        "id": "ServiceNow-AI/Apriel-Nemotron-15b-Thinker",
+        "name": "ServiceNow-AI/Apriel-Nemotron-15b-Thinker"
+      },
+      {
+        "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+        "name": "Qwen/Qwen3-30B-A3B-Instruct-2507"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+        "name": "Wan-AI/Wan2.2-I2V-A14B-Diffusers"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3.1",
+        "name": "deepseek-ai/DeepSeek-V3.1"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-S2V-14B",
+        "name": "Wan-AI/Wan2.2-S2V-14B"
+      },
+      {
+        "id": "LLM360/K2-Think",
+        "name": "LLM360/K2-Think"
+      },
+      {
+        "id": "Infinigence/Megrez2-3x7B-A3B-GGUF",
+        "name": "Infinigence/Megrez2-3x7B-A3B-GGUF"
+      },
+      {
+        "id": "inclusionAI/Ling-flash-2.0",
+        "name": "inclusionAI/Ling-flash-2.0"
+      },
+      {
+        "id": "meituan-longcat/LongCat-Flash-Thinking",
+        "name": "meituan-longcat/LongCat-Flash-Thinking"
+      },
+      {
+        "id": "eddy1111111/veo3_dis",
+        "name": "eddy1111111/veo3_dis"
+      },
+      {
+        "id": "eddy1111111/comfyui-frame-interpolation_model",
+        "name": "eddy1111111/comfyui-frame-interpolation_model"
+      },
+      {
+        "id": "foreverlasting1202/QuestA-Nemotron-1.5B",
+        "name": "foreverlasting1202/QuestA-Nemotron-1.5B"
+      },
+      {
+        "id": "inclusionAI/Ming-UniAudio-16B-A3B",
+        "name": "inclusionAI/Ming-UniAudio-16B-A3B"
+      },
+      {
+        "id": "inclusionAI/Ming-UniAudio-16B-A3B-Edit",
+        "name": "inclusionAI/Ming-UniAudio-16B-A3B-Edit"
+      },
+      {
+        "id": "eddy1111111/Lightx2v_is_dead",
+        "name": "eddy1111111/Lightx2v_is_dead"
+      },
+      {
+        "id": "zai-org/GLM-4.5V",
+        "name": "zai-org/GLM-4.5V"
+      },
+      {
+        "id": "vibevoice/VibeVoice-7B",
+        "name": "vibevoice/VibeVoice-7B"
+      },
+      {
+        "id": "Infinigence/Megrez2-3x7B-A3B",
+        "name": "Infinigence/Megrez2-3x7B-A3B"
+      },
+      {
+        "id": "XiaomiMiMo/MiMo-Audio-7B-Instruct",
+        "name": "XiaomiMiMo/MiMo-Audio-7B-Instruct"
+      },
+      {
+        "id": "yjoonjang/ColBERT-ko-v1.0",
+        "name": "yjoonjang/ColBERT-ko-v1.0"
+      },
+      {
+        "id": "google-bert/bert-base-uncased",
+        "name": "google-bert/bert-base-uncased"
+      },
+      {
+        "id": "openai-community/gpt2",
+        "name": "openai-community/gpt2"
+      },
+      {
+        "id": "Qwen/Qwen3-14B",
+        "name": "Qwen/Qwen3-14B"
+      },
+      {
+        "id": "ByteDance/Dolphin",
+        "name": "ByteDance/Dolphin"
+      },
+      {
+        "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+        "name": "Qwen/Qwen3-235B-A22B-Instruct-2507"
+      },
+      {
+        "id": "QuantStack/Wan2.2-I2V-A14B-GGUF",
+        "name": "QuantStack/Wan2.2-I2V-A14B-GGUF"
+      },
+      {
+        "id": "Qwen/Qwen3-4B-Thinking-2507",
+        "name": "Qwen/Qwen3-4B-Thinking-2507"
+      },
+      {
+        "id": "lodestones/Chroma1-HD",
+        "name": "lodestones/Chroma1-HD"
+      },
+      {
+        "id": "lodestones/Chroma1-Radiance",
+        "name": "lodestones/Chroma1-Radiance"
+      },
+      {
+        "id": "openbmb/MiniCPM-V-4_5",
+        "name": "openbmb/MiniCPM-V-4_5"
+      },
+      {
+        "id": "aoi-ot/VibeVoice-Large",
+        "name": "aoi-ot/VibeVoice-Large"
+      },
+      {
+        "id": "OPPOer/Qwen-Image-Pruning",
+        "name": "OPPOer/Qwen-Image-Pruning"
+      },
+      {
+        "id": "Qwen/Qwen3-Next-80B-A3B-Thinking",
+        "name": "Qwen/Qwen3-Next-80B-A3B-Thinking"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-micro-base",
+        "name": "ibm-granite/granite-4.0-micro-base"
+      },
+      {
+        "id": "robotics-diffusion-transformer/RDT2-VQ",
+        "name": "robotics-diffusion-transformer/RDT2-VQ"
+      },
+      {
+        "id": "Qwen/Qwen3Guard-Gen-8B",
+        "name": "Qwen/Qwen3Guard-Gen-8B"
+      },
+      {
+        "id": "inclusionAI/MingTok-Audio",
+        "name": "inclusionAI/MingTok-Audio"
+      },
+      {
+        "id": "inclusionAI/MingTok-Vision",
+        "name": "inclusionAI/MingTok-Vision"
+      },
+      {
+        "id": "Phr00t/Qwen-Rapid-AIO",
+        "name": "Phr00t/Qwen-Rapid-AIO"
+      },
+      {
+        "id": "mistralai/Mistral-7B-v0.1",
+        "name": "mistralai/Mistral-7B-v0.1"
+      },
+      {
+        "id": "Falconsai/nsfw_image_detection",
+        "name": "Falconsai/nsfw_image_detection"
+      },
+      {
+        "id": "microsoft/TRELLIS-image-large",
+        "name": "microsoft/TRELLIS-image-large"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
+      },
+      {
+        "id": "NeoQuasar/Kronos-base",
+        "name": "NeoQuasar/Kronos-base"
+      },
+      {
+        "id": "Adilbai/stock-trading-rl-agent",
+        "name": "Adilbai/stock-trading-rl-agent"
+      },
+      {
+        "id": "ibm-granite/granite-docling-258M-mlx",
+        "name": "ibm-granite/granite-docling-258M-mlx"
+      },
+      {
+        "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+        "name": "Qwen/Qwen3-Coder-480B-A35B-Instruct"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-T2V-A14B",
+        "name": "Wan-AI/Wan2.2-T2V-A14B"
+      },
+      {
+        "id": "unsloth/gpt-oss-20b-GGUF",
+        "name": "unsloth/gpt-oss-20b-GGUF"
+      },
+      {
+        "id": "nunchaku-tech/nunchaku-qwen-image",
+        "name": "nunchaku-tech/nunchaku-qwen-image"
+      },
+      {
+        "id": "pixai-labs/pixai-tagger-v0.9",
+        "name": "pixai-labs/pixai-tagger-v0.9"
+      },
+      {
+        "id": "swiss-ai/Apertus-8B-2509",
+        "name": "swiss-ai/Apertus-8B-2509"
+      },
+      {
+        "id": "inclusionAI/Ling-mini-2.0",
+        "name": "inclusionAI/Ling-mini-2.0"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-micro-base",
+        "name": "ibm-granite/granite-4.0-h-micro-base"
+      },
+      {
+        "id": "onnx-community/chatterbox-multilingual-ONNX",
+        "name": "onnx-community/chatterbox-multilingual-ONNX"
+      },
+      {
+        "id": "neuphonic/neutts-air-q4-gguf",
+        "name": "neuphonic/neutts-air-q4-gguf"
+      },
+      {
+        "id": "inclusionAI/Ring-mini-2.0-GGUF",
+        "name": "inclusionAI/Ring-mini-2.0-GGUF"
+      },
+      {
+        "id": "knowledgator/gliner-pii-edge-v1.0",
+        "name": "knowledgator/gliner-pii-edge-v1.0"
+      },
+      {
+        "id": "t-tech/flex-sae",
+        "name": "t-tech/flex-sae"
+      },
+      {
+        "id": "inclusionAI/Ring-flash-2.0-GGUF",
+        "name": "inclusionAI/Ring-flash-2.0-GGUF"
+      },
+      {
+        "id": "peteromallet/Qwen-Image-Edit-InSubject",
+        "name": "peteromallet/Qwen-Image-Edit-InSubject"
+      },
+      {
+        "id": "huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated-v2",
+        "name": "huihui-ai/Huihui-gpt-oss-20b-BF16-abliterated-v2"
+      },
+      {
+        "id": "unsloth/granite-4.0-h-tiny-GGUF",
+        "name": "unsloth/granite-4.0-h-tiny-GGUF"
+      },
+      {
+        "id": "DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B-GGUF",
+        "name": "DavidAU/L3.2-Rogue-Creative-Instruct-Uncensored-Abliterated-7B-GGUF"
+      },
+      {
+        "id": "canopylabs/orpheus-3b-0.1-ft",
+        "name": "canopylabs/orpheus-3b-0.1-ft"
+      },
+      {
+        "id": "reducto/RolmOCR",
+        "name": "reducto/RolmOCR"
+      },
+      {
+        "id": "Qwen/Qwen3-4B",
+        "name": "Qwen/Qwen3-4B"
+      },
+      {
+        "id": "PocketDoc/Dans-PersonalityEngine-V1.3.0-24b",
+        "name": "PocketDoc/Dans-PersonalityEngine-V1.3.0-24b"
+      },
+      {
+        "id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
+        "name": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF"
+      },
+      {
+        "id": "rasbt/qwen3-from-scratch",
+        "name": "rasbt/qwen3-from-scratch"
+      },
+      {
+        "id": "eddy1111111/sageattention-2.2.0-cp312-270-cu128-cp312-win_amd64",
+        "name": "eddy1111111/sageattention-2.2.0-cp312-270-cu128-cp312-win_amd64"
+      },
+      {
+        "id": "QuantStack/Wan2.2-TI2V-5B-GGUF",
+        "name": "QuantStack/Wan2.2-TI2V-5B-GGUF"
+      },
+      {
+        "id": "QuantStack/Wan2.2-T2V-A14B-GGUF",
+        "name": "QuantStack/Wan2.2-T2V-A14B-GGUF"
+      },
+      {
+        "id": "unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF",
+        "name": "unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF"
+      },
+      {
+        "id": "Jinx-org/Jinx-gpt-oss-20b",
+        "name": "Jinx-org/Jinx-gpt-oss-20b"
+      },
+      {
+        "id": "unsloth/Qwen3-4B-Instruct-2507-GGUF",
+        "name": "unsloth/Qwen3-4B-Instruct-2507-GGUF"
+      },
+      {
+        "id": "MeiGen-AI/InfiniteTalk",
+        "name": "MeiGen-AI/InfiniteTalk"
+      },
+      {
+        "id": "swiss-ai/Apertus-70B-Instruct-2509",
+        "name": "swiss-ai/Apertus-70B-Instruct-2509"
+      },
+      {
+        "id": "nineninesix/kani-tts-450m-0.1-pt",
+        "name": "nineninesix/kani-tts-450m-0.1-pt"
+      },
+      {
+        "id": "bytedance-research/HuMo",
+        "name": "bytedance-research/HuMo"
+      },
+      {
+        "id": "BAAI/bge-reasoner-embed-qwen3-8b-0923",
+        "name": "BAAI/bge-reasoner-embed-qwen3-8b-0923"
+      },
+      {
+        "id": "internlm/Spark-VL-7B",
+        "name": "internlm/Spark-VL-7B"
+      },
+      {
+        "id": "silveroxides/Chroma-LoRAs",
+        "name": "silveroxides/Chroma-LoRAs"
+      },
+      {
+        "id": "BAAI/RoboBrain-X0-Preview",
+        "name": "BAAI/RoboBrain-X0-Preview"
+      },
+      {
+        "id": "Vikhrmodels/Vistral-24B-Instruct",
+        "name": "Vikhrmodels/Vistral-24B-Instruct"
+      },
+      {
+        "id": "ByteDance-Seed/BFS-Prover-V2-32B",
+        "name": "ByteDance-Seed/BFS-Prover-V2-32B"
+      },
+      {
+        "id": "mlx-community/GLM-4.6-4bit",
+        "name": "mlx-community/GLM-4.6-4bit"
+      },
+      {
+        "id": "unsloth/granite-4.0-h-micro-GGUF",
+        "name": "unsloth/granite-4.0-h-micro-GGUF"
+      },
+      {
+        "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+      },
+      {
+        "id": "google/flan-t5-large",
+        "name": "google/flan-t5-large"
+      },
+      {
+        "id": "ggerganov/whisper.cpp",
+        "name": "ggerganov/whisper.cpp"
+      },
+      {
+        "id": "intfloat/multilingual-e5-large",
+        "name": "intfloat/multilingual-e5-large"
+      },
+      {
+        "id": "microsoft/Phi-3-mini-4k-instruct",
+        "name": "microsoft/Phi-3-mini-4k-instruct"
+      },
+      {
+        "id": "microsoft/Florence-2-large",
+        "name": "microsoft/Florence-2-large"
+      },
+      {
+        "id": "xinsir/controlnet-union-sdxl-1.0",
+        "name": "xinsir/controlnet-union-sdxl-1.0"
+      },
+      {
+        "id": "Qwen/Qwen2.5-7B-Instruct",
+        "name": "Qwen/Qwen2.5-7B-Instruct"
+      },
+      {
+        "id": "DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF",
+        "name": "DavidAU/Llama-3.2-8X3B-MOE-Dark-Champion-Instruct-uncensored-abliterated-18.4B-GGUF"
+      },
+      {
+        "id": "microsoft/phi-4",
+        "name": "microsoft/phi-4"
+      },
+      {
+        "id": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+        "name": "HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+      },
+      {
+        "id": "silveroxides/Chroma-GGUF",
+        "name": "silveroxides/Chroma-GGUF"
+      },
+      {
+        "id": "Wan-AI/Wan2.1-I2V-14B-720P",
+        "name": "Wan-AI/Wan2.1-I2V-14B-720P"
+      },
+      {
+        "id": "city96/umt5-xxl-encoder-gguf",
+        "name": "city96/umt5-xxl-encoder-gguf"
+      },
+      {
+        "id": "sesame/csm-1b",
+        "name": "sesame/csm-1b"
+      },
+      {
+        "id": "unsloth/Qwen3-30B-A3B-GGUF",
+        "name": "unsloth/Qwen3-30B-A3B-GGUF"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-tiny-preview",
+        "name": "ibm-granite/granite-4.0-tiny-preview"
+      },
+      {
+        "id": "microsoft/Phi-4-mini-flash-reasoning",
+        "name": "microsoft/Phi-4-mini-flash-reasoning"
+      },
+      {
+        "id": "microsoft/latent-zoning-networks",
+        "name": "microsoft/latent-zoning-networks"
+      },
+      {
+        "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
+        "name": "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8"
+      },
+      {
+        "id": "bullerwins/Wan2.2-I2V-A14B-GGUF",
+        "name": "bullerwins/Wan2.2-I2V-A14B-GGUF"
+      },
+      {
+        "id": "Comfy-Org/Qwen-Image_ComfyUI",
+        "name": "Comfy-Org/Qwen-Image_ComfyUI"
+      },
+      {
+        "id": "city96/Qwen-Image-gguf",
+        "name": "city96/Qwen-Image-gguf"
+      },
+      {
+        "id": "FireRedTeam/FireRedTTS2",
+        "name": "FireRedTeam/FireRedTTS2"
+      },
+      {
+        "id": "inclusionAI/LLaDA-MoE-7B-A1B-Instruct",
+        "name": "inclusionAI/LLaDA-MoE-7B-A1B-Instruct"
+      },
+      {
+        "id": "lmms-lab/LLaVA-OneVision-1.5-8B-Instruct",
+        "name": "lmms-lab/LLaVA-OneVision-1.5-8B-Instruct"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-tiny-base",
+        "name": "ibm-granite/granite-4.0-h-tiny-base"
+      },
+      {
+        "id": "unsloth/Magistral-Small-2509-GGUF",
+        "name": "unsloth/Magistral-Small-2509-GGUF"
+      },
+      {
+        "id": "Manojb/Qwen3-4B-toolcalling-gguf-codex",
+        "name": "Manojb/Qwen3-4B-toolcalling-gguf-codex"
+      },
+      {
+        "id": "Qwen/Qwen3-Next-80B-A3B-Instruct-FP8",
+        "name": "Qwen/Qwen3-Next-80B-A3B-Instruct-FP8"
+      },
+      {
+        "id": "SciReason/SciReasoner-8B",
+        "name": "SciReason/SciReasoner-8B"
+      },
+      {
+        "id": "aoxo/gpt-oss-20b-uncensored",
+        "name": "aoxo/gpt-oss-20b-uncensored"
+      },
+      {
+        "id": "unsloth/DeepSeek-V3.1-Terminus-GGUF",
+        "name": "unsloth/DeepSeek-V3.1-Terminus-GGUF"
+      },
+      {
+        "id": "qihoo360/TinyR1-32B",
+        "name": "qihoo360/TinyR1-32B"
+      },
+      {
+        "id": "Qwen/Qwen3Guard-Gen-0.6B",
+        "name": "Qwen/Qwen3Guard-Gen-0.6B"
+      },
+      {
+        "id": "neuphonic/neutts-air-q8-gguf",
+        "name": "neuphonic/neutts-air-q8-gguf"
+      },
+      {
+        "id": "xTimeCrystal/MiniModel-200M-Base",
+        "name": "xTimeCrystal/MiniModel-200M-Base"
+      },
+      {
+        "id": "inclusionAI/Ling-mini-2.0-GGUF",
+        "name": "inclusionAI/Ling-mini-2.0-GGUF"
+      },
+      {
+        "id": "vito95311/Qwen3-Omni-30B-A3B-Thinking-GGUF-INT8FP16",
+        "name": "vito95311/Qwen3-Omni-30B-A3B-Thinking-GGUF-INT8FP16"
+      },
+      {
+        "id": "ASLP-lab/Easy-Turn",
+        "name": "ASLP-lab/Easy-Turn"
+      },
+      {
+        "id": "ai-forever/Kandinsky-5.0-T2V-Lite-pretrain-5s",
+        "name": "ai-forever/Kandinsky-5.0-T2V-Lite-pretrain-5s"
+      },
+      {
+        "id": "wcy1122/MGM-Omni-TTS-2B-0927",
+        "name": "wcy1122/MGM-Omni-TTS-2B-0927"
+      },
+      {
+        "id": "huihui-ai/Huihui-gpt-oss-20b-mxfp4-abliterated-v2",
+        "name": "huihui-ai/Huihui-gpt-oss-20b-mxfp4-abliterated-v2"
+      },
+      {
+        "id": "mradermacher/Apriel-1.5-15b-Thinker-GGUF",
+        "name": "mradermacher/Apriel-1.5-15b-Thinker-GGUF"
+      },
+      {
+        "id": "google-bert/bert-base-chinese",
+        "name": "google-bert/bert-base-chinese"
+      },
+      {
+        "id": "microsoft/DialoGPT-medium",
+        "name": "microsoft/DialoGPT-medium"
+      },
+      {
+        "id": "speechbrain/spkrec-ecapa-voxceleb",
+        "name": "speechbrain/spkrec-ecapa-voxceleb"
+      },
+      {
+        "id": "google/flan-t5-base",
+        "name": "google/flan-t5-base"
+      },
+      {
+        "id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
+        "name": "mistralai/Mixtral-8x7B-Instruct-v0.1"
+      },
+      {
+        "id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+        "name": "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+      },
+      {
+        "id": "comfyanonymous/flux_text_encoders",
+        "name": "comfyanonymous/flux_text_encoders"
+      },
+      {
+        "id": "city96/t5-v1_1-xxl-encoder-gguf",
+        "name": "city96/t5-v1_1-xxl-encoder-gguf"
+      },
+      {
+        "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "name": "Qwen/Qwen2.5-Coder-7B-Instruct"
+      },
+      {
+        "id": "google/timesfm-2.0-500m-pytorch",
+        "name": "google/timesfm-2.0-500m-pytorch"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "name": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+      },
+      {
+        "id": "Qwen/Qwen2.5-VL-32B-Instruct",
+        "name": "Qwen/Qwen2.5-VL-32B-Instruct"
+      },
+      {
+        "id": "reedmayhew/claude-3.7-sonnet-reasoning-gemma3-12B",
+        "name": "reedmayhew/claude-3.7-sonnet-reasoning-gemma3-12B"
+      },
+      {
+        "id": "ByteDance-Seed/UI-TARS-1.5-7B",
+        "name": "ByteDance-Seed/UI-TARS-1.5-7B"
+      },
+      {
+        "id": "nari-labs/Dia-1.6B",
+        "name": "nari-labs/Dia-1.6B"
+      },
+      {
+        "id": "DeepHat/DeepHat-V1-7B",
+        "name": "DeepHat/DeepHat-V1-7B"
+      },
+      {
+        "id": "Qwen/Qwen3-32B",
+        "name": "Qwen/Qwen3-32B"
+      },
+      {
+        "id": "ACE-Step/ACE-Step-v1-3.5B",
+        "name": "ACE-Step/ACE-Step-v1-3.5B"
+      },
+      {
+        "id": "bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF",
+        "name": "bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-0528",
+        "name": "deepseek-ai/DeepSeek-R1-0528"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "name": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
+      },
+      {
+        "id": "Qwen/Qwen3-Embedding-4B",
+        "name": "Qwen/Qwen3-Embedding-4B"
+      },
+      {
+        "id": "eddy1111111/qwen3_8b_cl",
+        "name": "eddy1111111/qwen3_8b_cl"
+      },
+      {
+        "id": "HiDream-ai/HiDream-E1-1",
+        "name": "HiDream-ai/HiDream-E1-1"
+      },
+      {
+        "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
+        "name": "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8"
+      },
+      {
+        "id": "jhu-clsp/mmBERT-base",
+        "name": "jhu-clsp/mmBERT-base"
+      },
+      {
+        "id": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers",
+        "name": "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
+      },
+      {
+        "id": "dousery/medical-reasoning-gpt-oss-20b",
+        "name": "dousery/medical-reasoning-gpt-oss-20b"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3.1-Base",
+        "name": "deepseek-ai/DeepSeek-V3.1-Base"
+      },
+      {
+        "id": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+        "name": "ByteDance-Seed/Seed-OSS-36B-Instruct"
+      },
+      {
+        "id": "meituan-longcat/LongCat-Flash-Chat",
+        "name": "meituan-longcat/LongCat-Flash-Chat"
+      },
+      {
+        "id": "Kwai-Klear/Klear-46B-A2.5B-Instruct",
+        "name": "Kwai-Klear/Klear-46B-A2.5B-Instruct"
+      },
+      {
+        "id": "InstantX/Qwen-Image-ControlNet-Inpainting",
+        "name": "InstantX/Qwen-Image-ControlNet-Inpainting"
+      },
+      {
+        "id": "eddy1111111/deepspeed_windows",
+        "name": "eddy1111111/deepspeed_windows"
+      },
+      {
+        "id": "GAIR/LIMI",
+        "name": "GAIR/LIMI"
+      },
+      {
+        "id": "mistralai/Magistral-Small-2509-GGUF",
+        "name": "mistralai/Magistral-Small-2509-GGUF"
+      },
+      {
+        "id": "Qwen/Qwen3-Next-80B-A3B-Thinking-FP8",
+        "name": "Qwen/Qwen3-Next-80B-A3B-Thinking-FP8"
+      },
+      {
+        "id": "speach1sdef178/Project0_PJ0_Krea_v2_FP8_FP16",
+        "name": "speach1sdef178/Project0_PJ0_Krea_v2_FP8_FP16"
+      },
+      {
+        "id": "ovi054/extract-clothes-kontext-dev-lora",
+        "name": "ovi054/extract-clothes-kontext-dev-lora"
+      },
+      {
+        "id": "JinyiHan/JET-7B",
+        "name": "JinyiHan/JET-7B"
+      },
+      {
+        "id": "lamco-development/granite-docling-258M-onnx",
+        "name": "lamco-development/granite-docling-258M-onnx"
+      },
+      {
+        "id": "zerofata/MS3.2-PaintedFantasy-Visage-v4-34B",
+        "name": "zerofata/MS3.2-PaintedFantasy-Visage-v4-34B"
+      },
+      {
+        "id": "neovateai/UI-UG-7B",
+        "name": "neovateai/UI-UG-7B"
+      },
+      {
+        "id": "fangwu97/DeepSearch-1.5B",
+        "name": "fangwu97/DeepSearch-1.5B"
+      },
+      {
+        "id": "chetwinlow1/Ovi",
+        "name": "chetwinlow1/Ovi"
+      },
+      {
+        "id": "MikeRoz/GLM-4.6-exl3",
+        "name": "MikeRoz/GLM-4.6-exl3"
+      },
+      {
+        "id": "distilbert/distilbert-base-uncased",
+        "name": "distilbert/distilbert-base-uncased"
+      },
+      {
+        "id": "facebook/bart-large-cnn",
+        "name": "facebook/bart-large-cnn"
+      },
+      {
+        "id": "facebook/bart-large-mnli",
+        "name": "facebook/bart-large-mnli"
+      },
+      {
+        "id": "google/vit-base-patch16-224",
+        "name": "google/vit-base-patch16-224"
+      },
+      {
+        "id": "microsoft/deberta-v3-base",
+        "name": "microsoft/deberta-v3-base"
+      },
+      {
+        "id": "pyannote/speaker-diarization",
+        "name": "pyannote/speaker-diarization"
+      },
+      {
+        "id": "sentence-transformers/all-mpnet-base-v2",
+        "name": "sentence-transformers/all-mpnet-base-v2"
+      },
+      {
+        "id": "lj1995/VoiceConversionWebUI",
+        "name": "lj1995/VoiceConversionWebUI"
+      },
+      {
+        "id": "Genius-Society/HEp2",
+        "name": "Genius-Society/HEp2"
+      },
+      {
+        "id": "Genius-Society/piano_trans",
+        "name": "Genius-Society/piano_trans"
+      },
+      {
+        "id": "Genius-Society/MiVOLO",
+        "name": "Genius-Society/MiVOLO"
+      },
+      {
+        "id": "Genius-Society/hoyoMusic",
+        "name": "Genius-Society/hoyoMusic"
+      },
+      {
+        "id": "ccmusic-database/music_genre",
+        "name": "ccmusic-database/music_genre"
+      },
+      {
+        "id": "ccmusic-database/bel_canto",
+        "name": "ccmusic-database/bel_canto"
+      },
+      {
+        "id": "ccmusic-database/chest_falsetto",
+        "name": "ccmusic-database/chest_falsetto"
+      },
+      {
+        "id": "ccmusic-database/pianos",
+        "name": "ccmusic-database/pianos"
+      },
+      {
+        "id": "facebook/w2v-bert-2.0",
+        "name": "facebook/w2v-bert-2.0"
+      },
+      {
+        "id": "Genius-Society/svhn",
+        "name": "Genius-Society/svhn"
+      },
+      {
+        "id": "Genius-Society/insecta",
+        "name": "Genius-Society/insecta"
+      },
+      {
+        "id": "intfloat/multilingual-e5-large-instruct",
+        "name": "intfloat/multilingual-e5-large-instruct"
+      },
+      {
+        "id": "nomic-ai/nomic-embed-text-v1.5",
+        "name": "nomic-ai/nomic-embed-text-v1.5"
+      },
+      {
+        "id": "mixedbread-ai/mxbai-embed-large-v1",
+        "name": "mixedbread-ai/mxbai-embed-large-v1"
+      },
+      {
+        "id": "ccmusic-database/erhu_playing_tech",
+        "name": "ccmusic-database/erhu_playing_tech"
+      },
+      {
+        "id": "ccmusic-database/song_structure",
+        "name": "ccmusic-database/song_structure"
+      },
+      {
+        "id": "mistralai/Mistral-Nemo-Instruct-2407",
+        "name": "mistralai/Mistral-Nemo-Instruct-2407"
+      },
+      {
+        "id": "city96/FLUX.1-schnell-gguf",
+        "name": "city96/FLUX.1-schnell-gguf"
+      },
+      {
+        "id": "microsoft/Phi-3.5-mini-instruct",
+        "name": "microsoft/Phi-3.5-mini-instruct"
+      },
+      {
+        "id": "monetjoe/EMelodyGen",
+        "name": "monetjoe/EMelodyGen"
+      },
+      {
+        "id": "Qwen/Qwen2.5-0.5B",
+        "name": "Qwen/Qwen2.5-0.5B"
+      },
+      {
+        "id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "name": "Qwen/Qwen2.5-0.5B-Instruct"
+      },
+      {
+        "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+        "name": "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+      },
+      {
+        "id": "HuggingFaceTB/SmolVLM-Instruct",
+        "name": "HuggingFaceTB/SmolVLM-Instruct"
+      },
+      {
+        "id": "ccmusic-database/CTIS",
+        "name": "ccmusic-database/CTIS"
+      },
+      {
+        "id": "ccmusic-database/GZ_IsoTech",
+        "name": "ccmusic-database/GZ_IsoTech"
+      },
+      {
+        "id": "ccmusic-database/CNPM",
+        "name": "ccmusic-database/CNPM"
+      },
+      {
+        "id": "ccmusic-database/Guzheng_Tech99",
+        "name": "ccmusic-database/Guzheng_Tech99"
+      },
+      {
+        "id": "Genius-Society/yolov4_tt100k",
+        "name": "Genius-Society/yolov4_tt100k"
+      },
+      {
+        "id": "Genius-Society/tunesformer",
+        "name": "Genius-Society/tunesformer"
+      },
+      {
+        "id": "Genius-Society/chatglm_6b",
+        "name": "Genius-Society/chatglm_6b"
+      },
+      {
+        "id": "Genius-Society/gpt4all",
+        "name": "Genius-Society/gpt4all"
+      },
+      {
+        "id": "Genius-Society/ViT",
+        "name": "Genius-Society/ViT"
+      },
+      {
+        "id": "Genius-Society/SnakeAI",
+        "name": "Genius-Society/SnakeAI"
+      },
+      {
+        "id": "microsoft/Phi-4-mini-instruct",
+        "name": "microsoft/Phi-4-mini-instruct"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-V3-0324",
+        "name": "deepseek-ai/DeepSeek-V3-0324"
+      },
+      {
+        "id": "monetjoe/hdemucs_high_musdbhq",
+        "name": "monetjoe/hdemucs_high_musdbhq"
+      },
+      {
+        "id": "ibm-granite/granite-3.3-8b-instruct",
+        "name": "ibm-granite/granite-3.3-8b-instruct"
+      },
+      {
+        "id": "Qwen/Qwen3-1.7B",
+        "name": "Qwen/Qwen3-1.7B"
+      },
+      {
+        "id": "Qwen/Qwen3-30B-A3B",
+        "name": "Qwen/Qwen3-30B-A3B"
+      },
+      {
+        "id": "microsoft/Phi-4-mini-reasoning",
+        "name": "microsoft/Phi-4-mini-reasoning"
+      },
+      {
+        "id": "Datadog/Toto-Open-Base-1.0",
+        "name": "Datadog/Toto-Open-Base-1.0"
+      },
+      {
+        "id": "darkc0de/XortronCriminalComputingConfig",
+        "name": "darkc0de/XortronCriminalComputingConfig"
+      },
+      {
+        "id": "Qwen/Qwen3-8B-GGUF",
+        "name": "Qwen/Qwen3-8B-GGUF"
+      },
+      {
+        "id": "inesc-id/WhisperLv3-FT",
+        "name": "inesc-id/WhisperLv3-FT"
+      },
+      {
+        "id": "Wan-AI/Wan2.1-VACE-14B",
+        "name": "Wan-AI/Wan2.1-VACE-14B"
+      },
+      {
+        "id": "Qwen/Qwen3-Embedding-8B",
+        "name": "Qwen/Qwen3-Embedding-8B"
+      },
+      {
+        "id": "ibm-granite/granite-vision-3.3-2b",
+        "name": "ibm-granite/granite-vision-3.3-2b"
+      },
+      {
+        "id": "vrgamedevgirl84/Wan14BT2VFusioniX",
+        "name": "vrgamedevgirl84/Wan14BT2VFusioniX"
+      },
+      {
+        "id": "neuphonic/neucodec",
+        "name": "neuphonic/neucodec"
+      },
+      {
+        "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+        "name": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+      },
+      {
+        "id": "mistralai/Devstral-Small-2507",
+        "name": "mistralai/Devstral-Small-2507"
+      },
+      {
+        "id": "t-tech/T-one",
+        "name": "t-tech/T-one"
+      },
+      {
+        "id": "prithivMLmods/Qwen2.5-VL-7B-Abliterated-Caption-it",
+        "name": "prithivMLmods/Qwen2.5-VL-7B-Abliterated-Caption-it"
+      },
+      {
+        "id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+        "name": "Qwen/Qwen3-30B-A3B-Thinking-2507"
+      },
+      {
+        "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8",
+        "name": "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8"
+      },
+      {
+        "id": "tencent/POINTS-Reader",
+        "name": "tencent/POINTS-Reader"
+      },
+      {
+        "id": "QuantStack/Qwen-Image-Edit-GGUF",
+        "name": "QuantStack/Qwen-Image-Edit-GGUF"
+      },
+      {
+        "id": "neuphonic/neucodec-onnx-decoder",
+        "name": "neuphonic/neucodec-onnx-decoder"
+      },
+      {
+        "id": "peteromallet/Qwen-Image-Edit-InStyle",
+        "name": "peteromallet/Qwen-Image-Edit-InStyle"
+      },
+      {
+        "id": "Vikhrmodels/Borealis",
+        "name": "Vikhrmodels/Borealis"
+      },
+      {
+        "id": "NHirose/omnivla-original",
+        "name": "NHirose/omnivla-original"
+      },
+      {
+        "id": "MCG-NJU/MotionRAG",
+        "name": "MCG-NJU/MotionRAG"
+      },
+      {
+        "id": "Qwen/Qwen3Guard-Gen-4B",
+        "name": "Qwen/Qwen3Guard-Gen-4B"
+      },
+      {
+        "id": "Qwen/Qwen3Guard-Stream-0.6B",
+        "name": "Qwen/Qwen3Guard-Stream-0.6B"
+      },
+      {
+        "id": "ovedrive/Qwen-Image-Edit-2509-4bit",
+        "name": "ovedrive/Qwen-Image-Edit-2509-4bit"
+      },
+      {
+        "id": "FractalAIResearch/Fathom-Synthesizer-4B",
+        "name": "FractalAIResearch/Fathom-Synthesizer-4B"
+      },
+      {
+        "id": "inclusionAI/Ling-flash-2.0-GGUF",
+        "name": "inclusionAI/Ling-flash-2.0-GGUF"
+      },
+      {
+        "id": "knowledgator/gliner-pii-base-v1.0",
+        "name": "knowledgator/gliner-pii-base-v1.0"
+      },
+      {
+        "id": "knowledgator/gliner-pii-small-v1.0",
+        "name": "knowledgator/gliner-pii-small-v1.0"
+      },
+      {
+        "id": "flymy-ai/qwen-image-edit-2509-inscene-lora",
+        "name": "flymy-ai/qwen-image-edit-2509-inscene-lora"
+      },
+      {
+        "id": "JinyiHan/JET-1.5B",
+        "name": "JinyiHan/JET-1.5B"
+      },
+      {
+        "id": "THU-KEG/SIRI-7B-high",
+        "name": "THU-KEG/SIRI-7B-high"
+      },
+      {
+        "id": "OpenGVLab/InternVL3_5-14B-Flash",
+        "name": "OpenGVLab/InternVL3_5-14B-Flash"
+      },
+      {
+        "id": "OpenGVLab/InternVL3_5-241B-A28B-Flash",
+        "name": "OpenGVLab/InternVL3_5-241B-A28B-Flash"
+      },
+      {
+        "id": "aquif-ai/aquif-3.6-8B",
+        "name": "aquif-ai/aquif-3.6-8B"
+      },
+      {
+        "id": "inclusionAI/Ring-mini-linear-2.0-GPTQ-int4",
+        "name": "inclusionAI/Ring-mini-linear-2.0-GPTQ-int4"
+      },
+      {
+        "id": "inclusionAI/Ring-flash-linear-2.0-GPTQ-int4",
+        "name": "inclusionAI/Ring-flash-linear-2.0-GPTQ-int4"
+      },
+      {
+        "id": "Vikhrmodels/Vistral-24B-Instruct-GGUF",
+        "name": "Vikhrmodels/Vistral-24B-Instruct-GGUF"
+      },
+      {
+        "id": "Downtown-Case/GLM-4.6-128GB-RAM-IK-GGUF",
+        "name": "Downtown-Case/GLM-4.6-128GB-RAM-IK-GGUF"
+      },
+      {
+        "id": "unsloth/granite-4.0-micro-GGUF",
+        "name": "unsloth/granite-4.0-micro-GGUF"
+      },
+      {
+        "id": "BasedBase/GLM-4.5-Air-GLM-4.6-Distill",
+        "name": "BasedBase/GLM-4.5-Air-GLM-4.6-Distill"
+      },
+      {
+        "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+        "name": "cross-encoder/ms-marco-MiniLM-L6-v2"
+      },
+      {
+        "id": "facebook/detr-resnet-50",
+        "name": "facebook/detr-resnet-50"
+      },
+      {
+        "id": "pyannote/embedding",
+        "name": "pyannote/embedding"
+      },
+      {
+        "id": "speechbrain/sepformer-wham-enhancement",
+        "name": "speechbrain/sepformer-wham-enhancement"
+      },
+      {
+        "id": "impira/layoutlm-document-qa",
+        "name": "impira/layoutlm-document-qa"
+      },
+      {
+        "id": "google/flan-t5-small",
+        "name": "google/flan-t5-small"
+      },
+      {
+        "id": "EleutherAI/pythia-410m",
+        "name": "EleutherAI/pythia-410m"
+      },
+      {
+        "id": "suno/bark",
+        "name": "suno/bark"
+      },
+      {
+        "id": "IDEA-Research/grounding-dino-base",
+        "name": "IDEA-Research/grounding-dino-base"
+      },
+      {
+        "id": "Falconsai/text_summarization",
+        "name": "Falconsai/text_summarization"
+      },
+      {
+        "id": "tunis-ai/TunBERT",
+        "name": "tunis-ai/TunBERT"
+      },
+      {
+        "id": "google/madlad400-3b-mt",
+        "name": "google/madlad400-3b-mt"
+      },
+      {
+        "id": "mistralai/Mistral-7B-Instruct-v0.2",
+        "name": "mistralai/Mistral-7B-Instruct-v0.2"
+      },
+      {
+        "id": "mlx-community/whisper-large-v3-mlx",
+        "name": "mlx-community/whisper-large-v3-mlx"
+      },
+      {
+        "id": "google/siglip-so400m-patch14-384",
+        "name": "google/siglip-so400m-patch14-384"
+      },
+      {
+        "id": "llava-hf/llava-v1.6-mistral-7b-hf",
+        "name": "llava-hf/llava-v1.6-mistral-7b-hf"
+      },
+      {
+        "id": "BAAI/bge-reranker-v2-m3",
+        "name": "BAAI/bge-reranker-v2-m3"
+      },
+      {
+        "id": "xinsir/controlnet-tile-sdxl-1.0",
+        "name": "xinsir/controlnet-tile-sdxl-1.0"
+      },
+      {
+        "id": "Alibaba-NLP/gte-multilingual-base",
+        "name": "Alibaba-NLP/gte-multilingual-base"
+      },
+      {
+        "id": "dphn/dolphin-2.9.3-mistral-nemo-12b-gguf",
+        "name": "dphn/dolphin-2.9.3-mistral-nemo-12b-gguf"
+      },
+      {
+        "id": "Qwen/Qwen2-Audio-7B-Instruct",
+        "name": "Qwen/Qwen2-Audio-7B-Instruct"
+      },
+      {
+        "id": "zai-org/CogVideoX-2b",
+        "name": "zai-org/CogVideoX-2b"
+      },
+      {
+        "id": "genmo/mochi-1-preview",
+        "name": "genmo/mochi-1-preview"
+      },
+      {
+        "id": "XLabs-AI/flux-ip-adapter-v2",
+        "name": "XLabs-AI/flux-ip-adapter-v2"
+      },
+      {
+        "id": "ai4bharat/indic-parler-tts",
+        "name": "ai4bharat/indic-parler-tts"
+      },
+      {
+        "id": "hungng/Llama-3.2-uncensored-erotica",
+        "name": "hungng/Llama-3.2-uncensored-erotica"
+      },
+      {
+        "id": "HuggingFaceTB/SmolVLM-256M-Instruct",
+        "name": "HuggingFaceTB/SmolVLM-256M-Instruct"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+      },
+      {
+        "id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+        "name": "HuggingFaceTB/SmolVLM-500M-Instruct"
+      },
+      {
+        "id": "Qwen/Qwen2.5-7B-Instruct-1M",
+        "name": "Qwen/Qwen2.5-7B-Instruct-1M"
+      },
+      {
+        "id": "vidore/colqwen2.5-v0.2",
+        "name": "vidore/colqwen2.5-v0.2"
+      },
+      {
+        "id": "lerobot/pi0",
+        "name": "lerobot/pi0"
+      },
+      {
+        "id": "DavidAU/Llama-3.2-8X4B-MOE-V2-Dark-Champion-Instruct-uncensored-abliterated-21B-GGUF",
+        "name": "DavidAU/Llama-3.2-8X4B-MOE-V2-Dark-Champion-Instruct-uncensored-abliterated-21B-GGUF"
+      },
+      {
+        "id": "humain-ai/ALLaM-7B-Instruct-preview",
+        "name": "humain-ai/ALLaM-7B-Instruct-preview"
+      },
+      {
+        "id": "microsoft/Phi-4-multimodal-instruct",
+        "name": "microsoft/Phi-4-multimodal-instruct"
+      },
+      {
+        "id": "Wan-AI/Wan2.1-T2V-14B-Diffusers",
+        "name": "Wan-AI/Wan2.1-T2V-14B-Diffusers"
+      },
+      {
+        "id": "huihui-ai/DeepSeek-V3-abliterated",
+        "name": "huihui-ai/DeepSeek-V3-abliterated"
+      },
+      {
+        "id": "BlinkDL/rwkv7-g1",
+        "name": "BlinkDL/rwkv7-g1"
+      },
+      {
+        "id": "ServiceNow-AI/Apriel-5B-Instruct",
+        "name": "ServiceNow-AI/Apriel-5B-Instruct"
+      },
+      {
+        "id": "microsoft/bitnet-b1.58-2B-4T",
+        "name": "microsoft/bitnet-b1.58-2B-4T"
+      },
+      {
+        "id": "Qwen/Qwen3-0.6B-Base",
+        "name": "Qwen/Qwen3-0.6B-Base"
+      },
+      {
+        "id": "unsloth/Qwen3-8B-unsloth-bnb-4bit",
+        "name": "unsloth/Qwen3-8B-unsloth-bnb-4bit"
+      },
+      {
+        "id": "numind/NuExtract-2.0-8B",
+        "name": "numind/NuExtract-2.0-8B"
+      },
+      {
+        "id": "Wan-AI/Wan2.1-VACE-1.3B",
+        "name": "Wan-AI/Wan2.1-VACE-1.3B"
+      },
+      {
+        "id": "unsloth/whisper-large-v3",
+        "name": "unsloth/whisper-large-v3"
+      },
+      {
+        "id": "minishlab/potion-multilingual-128M",
+        "name": "minishlab/potion-multilingual-128M"
+      },
+      {
+        "id": "tarun7r/Finance-Llama-8B",
+        "name": "tarun7r/Finance-Llama-8B"
+      },
+      {
+        "id": "Qwen/Qwen3-Reranker-8B",
+        "name": "Qwen/Qwen3-Reranker-8B"
+      },
+      {
+        "id": "nvidia/AMPLIFY_350M",
+        "name": "nvidia/AMPLIFY_350M"
+      },
+      {
+        "id": "nari-labs/Dia-1.6B-0626",
+        "name": "nari-labs/Dia-1.6B-0626"
+      },
+      {
+        "id": "ParallelLLC/algorithmic_trading",
+        "name": "ParallelLLC/algorithmic_trading"
+      },
+      {
+        "id": "zai-org/GLM-4.1V-9B-Thinking",
+        "name": "zai-org/GLM-4.1V-9B-Thinking"
+      },
+      {
+        "id": "mistralai/Voxtral-Mini-3B-2507",
+        "name": "mistralai/Voxtral-Mini-3B-2507"
+      },
+      {
+        "id": "allenai/olmOCR-7B-0725-FP8",
+        "name": "allenai/olmOCR-7B-0725-FP8"
+      },
+      {
+        "id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
+        "name": "Qwen/Qwen3-235B-A22B-Thinking-2507"
+      },
+      {
+        "id": "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+        "name": "Wan-AI/Wan2.2-T2V-A14B-Diffusers"
+      },
+      {
+        "id": "Qwen/Qwen3-30B-A3B-Thinking-2507-FP8",
+        "name": "Qwen/Qwen3-30B-A3B-Thinking-2507-FP8"
+      },
+      {
+        "id": "unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF",
+        "name": "unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF"
+      },
+      {
+        "id": "arcee-ai/AFM-4.5B",
+        "name": "arcee-ai/AFM-4.5B"
+      },
+      {
+        "id": "numind/NuMarkdown-8B-Thinking",
+        "name": "numind/NuMarkdown-8B-Thinking"
+      },
+      {
+        "id": "flymy-ai/qwen-image-realism-lora",
+        "name": "flymy-ai/qwen-image-realism-lora"
+      },
+      {
+        "id": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
+        "name": "unsloth/Qwen3-4B-Thinking-2507-GGUF"
+      },
+      {
+        "id": "huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated",
+        "name": "huihui-ai/Huihui-Qwen3-4B-Instruct-2507-abliterated"
+      },
+      {
+        "id": "Skywork/Matrix-Game-2.0",
+        "name": "Skywork/Matrix-Game-2.0"
+      },
+      {
+        "id": "ModernVBERT/modernvbert",
+        "name": "ModernVBERT/modernvbert"
+      },
+      {
+        "id": "allenai/olmOCR-7B-0825",
+        "name": "allenai/olmOCR-7B-0825"
+      },
+      {
+        "id": "FreeSEED-AI/gpt-oss-120b-mandarin-thinking",
+        "name": "FreeSEED-AI/gpt-oss-120b-mandarin-thinking"
+      },
+      {
+        "id": "Kijai/WanVideo_comfy_GGUF",
+        "name": "Kijai/WanVideo_comfy_GGUF"
+      },
+      {
+        "id": "ostris/wan22_i2v_14b_orbit_shot_lora",
+        "name": "ostris/wan22_i2v_14b_orbit_shot_lora"
+      },
+      {
+        "id": "jhu-clsp/mmBERT-small",
+        "name": "jhu-clsp/mmBERT-small"
+      },
+      {
+        "id": "mradermacher/Qwen3-42B-A3B-2507-Thinking-Abliterated-uncensored-TOTAL-RECALL-v2-Medium-MASTER-CODER-i1-GGUF",
+        "name": "mradermacher/Qwen3-42B-A3B-2507-Thinking-Abliterated-uncensored-TOTAL-RECALL-v2-Medium-MASTER-CODER-i1-GGUF"
+      },
+      {
+        "id": "thedeoxen/refcontrol-flux-kontext-reference-pose-lora",
+        "name": "thedeoxen/refcontrol-flux-kontext-reference-pose-lora"
+      },
+      {
+        "id": "OpenGVLab/InternVL3_5-30B-A3B",
+        "name": "OpenGVLab/InternVL3_5-30B-A3B"
+      },
+      {
+        "id": "NousResearch/Hermes-4-14B",
+        "name": "NousResearch/Hermes-4-14B"
+      },
+      {
+        "id": "swiss-ai/Apertus-70B-2509",
+        "name": "swiss-ai/Apertus-70B-2509"
+      },
+      {
+        "id": "baidu/ERNIE-4.5-21B-A3B-Thinking",
+        "name": "baidu/ERNIE-4.5-21B-A3B-Thinking"
+      },
+      {
+        "id": "Alpha-VLLM/Lumina-DiMOO",
+        "name": "Alpha-VLLM/Lumina-DiMOO"
+      },
+      {
+        "id": "Tesslate/WEBGEN-OSS-20B",
+        "name": "Tesslate/WEBGEN-OSS-20B"
+      },
+      {
+        "id": "unsloth/Qwen3-Next-80B-A3B-Instruct",
+        "name": "unsloth/Qwen3-Next-80B-A3B-Instruct"
+      },
+      {
+        "id": "silveroxides/Chroma1-Radiance-GGUF",
+        "name": "silveroxides/Chroma1-Radiance-GGUF"
+      },
+      {
+        "id": "cpatonn/Qwen3-Next-80B-A3B-Instruct-AWQ-4bit",
+        "name": "cpatonn/Qwen3-Next-80B-A3B-Instruct-AWQ-4bit"
+      },
+      {
+        "id": "BasedBase/Qwen3-30B-A3B-Thinking-2507-Deepseek-v3.1-Distill-V2",
+        "name": "BasedBase/Qwen3-30B-A3B-Thinking-2507-Deepseek-v3.1-Distill-V2"
+      },
+      {
+        "id": "JusperLee/Dolphin",
+        "name": "JusperLee/Dolphin"
+      },
+      {
+        "id": "inclusionAI/Ling-flash-base-2.0",
+        "name": "inclusionAI/Ling-flash-base-2.0"
+      },
+      {
+        "id": "unsloth/Magistral-Small-2509",
+        "name": "unsloth/Magistral-Small-2509"
+      },
+      {
+        "id": "XiaomiMiMo/MiMo-Audio-7B-Base",
+        "name": "XiaomiMiMo/MiMo-Audio-7B-Base"
+      },
+      {
+        "id": "huihui-ai/Huihui-Tongyi-DeepResearch-30B-A3B-abliterated",
+        "name": "huihui-ai/Huihui-Tongyi-DeepResearch-30B-A3B-abliterated"
+      },
+      {
+        "id": "Kijai/vitpose_comfy",
+        "name": "Kijai/vitpose_comfy"
+      },
+      {
+        "id": "vito95311/Qwen3-Omni-30B-A3B-Thinking-INT8FP16",
+        "name": "vito95311/Qwen3-Omni-30B-A3B-Thinking-INT8FP16"
+      },
+      {
+        "id": "OpenGVLab/VideoChat-R1_5-7B",
+        "name": "OpenGVLab/VideoChat-R1_5-7B"
+      },
+      {
+        "id": "ibm-granite/granite-4.0-h-tiny-GGUF",
+        "name": "ibm-granite/granite-4.0-h-tiny-GGUF"
+      },
+      {
+        "id": "robotics-diffusion-transformer/RDT2-FM",
+        "name": "robotics-diffusion-transformer/RDT2-FM"
+      },
+      {
+        "id": "XenArcAI/AIRealNet",
+        "name": "XenArcAI/AIRealNet"
+      },
+      {
+        "id": "zenlm/zen-eco-4b-instruct",
+        "name": "zenlm/zen-eco-4b-instruct"
+      },
+      {
+        "id": "gabriellarson/GroveMoE-Inst-GGUF",
+        "name": "gabriellarson/GroveMoE-Inst-GGUF"
+      },
+      {
+        "id": "lmms-lab/LLaVA-OneVision-1.5-4B-Instruct",
+        "name": "lmms-lab/LLaVA-OneVision-1.5-4B-Instruct"
+      },
+      {
+        "id": "ai-forever/Kandinsky-5.0-T2V-Lite-sft-10s",
+        "name": "ai-forever/Kandinsky-5.0-T2V-Lite-sft-10s"
+      },
+      {
+        "id": "openmed-community/AFM-4.5B-OpenMed",
+        "name": "openmed-community/AFM-4.5B-OpenMed"
+      },
+      {
+        "id": "openmed-community/AFM-4.5B-OpenMed-RL-CoT",
+        "name": "openmed-community/AFM-4.5B-OpenMed-RL-CoT"
+      },
+      {
+        "id": "openmed-community/AFM-4.5B-OpenMed-GGUF",
+        "name": "openmed-community/AFM-4.5B-OpenMed-GGUF"
+      },
+      {
+        "id": "puzankevichvanya/JarvisAI_9_Nano",
+        "name": "puzankevichvanya/JarvisAI_9_Nano"
+      },
+      {
+        "id": "OpenGVLab/InternVL3_5-30B-A3B-Flash",
+        "name": "OpenGVLab/InternVL3_5-30B-A3B-Flash"
+      },
+      {
+        "id": "DiffSynth-Studio/Qwen-Image-Distill-LoRA",
+        "name": "DiffSynth-Studio/Qwen-Image-Distill-LoRA"
+      },
+      {
+        "id": "Retreatcost/Shisa-K-sakurization",
+        "name": "Retreatcost/Shisa-K-sakurization"
+      },
+      {
+        "id": "Proooof/Finance_NLP_Toolkit",
+        "name": "Proooof/Finance_NLP_Toolkit"
+      },
+      {
+        "id": "OpenGVLab/SDLM-32B-D4",
+        "name": "OpenGVLab/SDLM-32B-D4"
+      },
+      {
+        "id": "IPADS-SAI/MobiMind-Mixed-7B",
+        "name": "IPADS-SAI/MobiMind-Mixed-7B"
+      },
+      {
+        "id": "aciklab/kubernetes-ai-lora",
+        "name": "aciklab/kubernetes-ai-lora"
+      },
+      {
+        "id": "mradermacher/CapRL-3B-GGUF",
+        "name": "mradermacher/CapRL-3B-GGUF"
+      },
+      {
+        "id": "ABDALLALSWAITI/vibevoice-arabic-Z",
+        "name": "ABDALLALSWAITI/vibevoice-arabic-Z"
+      },
+      {
+        "id": "ai-forever/Kandinsky-5.0-T2V-Lite-distilled16steps-10s",
+        "name": "ai-forever/Kandinsky-5.0-T2V-Lite-distilled16steps-10s"
+      },
+      {
+        "id": "unsloth/granite-4.0-h-small",
+        "name": "unsloth/granite-4.0-h-small"
+      },
+      {
+        "id": "mradermacher/kani-tts-370m-GGUF",
+        "name": "mradermacher/kani-tts-370m-GGUF"
+      },
+      {
+        "id": "tori29umai/QwenImageEdit2509_LoRA",
+        "name": "tori29umai/QwenImageEdit2509_LoRA"
+      },
+      {
+        "id": "unsloth/granite-4.0-micro-unsloth-bnb-4bit",
+        "name": "unsloth/granite-4.0-micro-unsloth-bnb-4bit"
+      },
+      {
+        "id": "eddy1111111/SageAttention3.1",
+        "name": "eddy1111111/SageAttention3.1"
+      },
+      {
+        "id": "google-bert/bert-base-multilingual-cased",
+        "name": "google-bert/bert-base-multilingual-cased"
+      },
+      {
+        "id": "distilbert/distilbert-base-german-cased",
+        "name": "distilbert/distilbert-base-german-cased"
+      },
+      {
+        "id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+        "name": "distilbert/distilbert-base-uncased-finetuned-sst-2-english"
+      },
+      {
+        "id": "EleutherAI/gpt-neo-125m",
+        "name": "EleutherAI/gpt-neo-125m"
+      },
+      {
+        "id": "Helsinki-NLP/opus-mt-en-zh",
+        "name": "Helsinki-NLP/opus-mt-en-zh"
+      },
+      {
+        "id": "cointegrated/rubert-tiny2",
+        "name": "cointegrated/rubert-tiny2"
+      },
+      {
+        "id": "dslim/bert-base-NER",
+        "name": "dslim/bert-base-NER"
+      },
+      {
+        "id": "facebook/blenderbot-400M-distill",
+        "name": "facebook/blenderbot-400M-distill"
+      },
+      {
+        "id": "joeddav/xlm-roberta-large-xnli",
+        "name": "joeddav/xlm-roberta-large-xnli"
+      },
+      {
+        "id": "microsoft/deberta-v3-large",
+        "name": "microsoft/deberta-v3-large"
+      },
+      {
+        "id": "microsoft/mdeberta-v3-base",
+        "name": "microsoft/mdeberta-v3-base"
+      },
+      {
+        "id": "microsoft/trocr-base-handwritten",
+        "name": "microsoft/trocr-base-handwritten"
+      },
+      {
+        "id": "nlptown/bert-base-multilingual-uncased-sentiment",
+        "name": "nlptown/bert-base-multilingual-uncased-sentiment"
+      },
+      {
+        "id": "papluca/xlm-roberta-base-language-detection",
+        "name": "papluca/xlm-roberta-base-language-detection"
+      },
+      {
+        "id": "pyannote/segmentation",
+        "name": "pyannote/segmentation"
+      },
+      {
+        "id": "sentence-transformers/stsb-xlm-r-multilingual",
+        "name": "sentence-transformers/stsb-xlm-r-multilingual"
+      },
+      {
+        "id": "speechbrain/emotion-recognition-wav2vec2-IEMOCAP",
+        "name": "speechbrain/emotion-recognition-wav2vec2-IEMOCAP"
+      },
+      {
+        "id": "superb/hubert-large-superb-er",
+        "name": "superb/hubert-large-superb-er"
+      },
+      {
+        "id": "microsoft/resnet-18",
+        "name": "microsoft/resnet-18"
+      },
+      {
+        "id": "d4data/biomedical-ner-all",
+        "name": "d4data/biomedical-ner-all"
+      },
+      {
+        "id": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+        "name": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K"
+      },
+      {
+        "id": "SamLowe/roberta-base-go_emotions",
+        "name": "SamLowe/roberta-base-go_emotions"
+      },
+      {
+        "id": "openai/whisper-small",
+        "name": "openai/whisper-small"
+      },
+      {
+        "id": "facebook/esm2_t33_650M_UR50D",
+        "name": "facebook/esm2_t33_650M_UR50D"
+      },
+      {
+        "id": "microsoft/table-transformer-detection",
+        "name": "microsoft/table-transformer-detection"
+      },
+      {
+        "id": "google/flan-t5-xxl",
+        "name": "google/flan-t5-xxl"
+      },
+      {
+        "id": "trpakov/vit-face-expression",
+        "name": "trpakov/vit-face-expression"
+      },
+      {
+        "id": "laion/CLIP-ViT-H-14-frozen-xlm-roberta-large-laion5B-s13B-b90k",
+        "name": "laion/CLIP-ViT-H-14-frozen-xlm-roberta-large-laion5B-s13B-b90k"
+      },
+      {
+        "id": "microsoft/biogpt",
+        "name": "microsoft/biogpt"
+      },
+      {
+        "id": "tarteel-ai/whisper-base-ar-quran",
+        "name": "tarteel-ai/whisper-base-ar-quran"
+      },
+      {
+        "id": "timbrooks/instruct-pix2pix",
+        "name": "timbrooks/instruct-pix2pix"
+      },
+      {
+        "id": "ai-forever/FRED-T5-1.7B",
+        "name": "ai-forever/FRED-T5-1.7B"
+      },
+      {
+        "id": "microsoft/speecht5_tts",
+        "name": "microsoft/speecht5_tts"
+      },
+      {
+        "id": "Salesforce/blip2-opt-2.7b",
+        "name": "Salesforce/blip2-opt-2.7b"
+      },
+      {
+        "id": "patrickjohncyh/fashion-clip",
+        "name": "patrickjohncyh/fashion-clip"
+      },
+      {
+        "id": "facebook/sam-vit-huge",
+        "name": "facebook/sam-vit-huge"
+      },
+      {
+        "id": "ai-forever/ruGPT-3.5-13B",
+        "name": "ai-forever/ruGPT-3.5-13B"
+      },
+      {
+        "id": "Xenova/all-MiniLM-L6-v2",
+        "name": "Xenova/all-MiniLM-L6-v2"
+      },
+      {
+        "id": "intfloat/e5-base-v2",
+        "name": "intfloat/e5-base-v2"
+      },
+      {
+        "id": "colbert-ir/colbertv2.0",
+        "name": "colbert-ir/colbertv2.0"
+      },
+      {
+        "id": "guoyww/animatediff",
+        "name": "guoyww/animatediff"
+      },
+      {
+        "id": "OpenGVLab/ViCLIP",
+        "name": "OpenGVLab/ViCLIP"
+      },
+      {
+        "id": "BAAI/bge-base-en-v1.5",
+        "name": "BAAI/bge-base-en-v1.5"
+      },
+      {
+        "id": "BAAI/bge-large-en-v1.5",
+        "name": "BAAI/bge-large-en-v1.5"
+      },
+      {
+        "id": "BAAI/bge-large-zh-v1.5",
+        "name": "BAAI/bge-large-zh-v1.5"
+      },
+      {
+        "id": "nickypro/tinyllama-15M",
+        "name": "nickypro/tinyllama-15M"
+      },
+      {
+        "id": "jbochi/madlad400-3b-mt",
+        "name": "jbochi/madlad400-3b-mt"
+      },
+      {
+        "id": "google/siglip-base-patch16-224",
+        "name": "google/siglip-base-patch16-224"
+      },
+      {
+        "id": "lakshyakh93/deberta_finetuned_pii",
+        "name": "lakshyakh93/deberta_finetuned_pii"
+      },
+      {
+        "id": "dima806/deepfake_vs_real_image_detection",
+        "name": "dima806/deepfake_vs_real_image_detection"
+      },
+      {
+        "id": "BEE-spoke-data/smol_llama-81M-tied",
+        "name": "BEE-spoke-data/smol_llama-81M-tied"
+      },
+      {
+        "id": "teknium/OpenHermes-2.5-Mistral-7B",
+        "name": "teknium/OpenHermes-2.5-Mistral-7B"
+      },
+      {
+        "id": "Systran/faster-whisper-large-v3",
+        "name": "Systran/faster-whisper-large-v3"
+      },
+      {
+        "id": "TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF",
+        "name": "TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF"
+      },
+      {
+        "id": "upstage/SOLAR-10.7B-v1.0",
+        "name": "upstage/SOLAR-10.7B-v1.0"
+      },
+      {
+        "id": "TheBloke/dolphin-2.7-mixtral-8x7b-GGUF",
+        "name": "TheBloke/dolphin-2.7-mixtral-8x7b-GGUF"
+      },
+      {
+        "id": "lj1995/GPT-SoVITS-windows-package",
+        "name": "lj1995/GPT-SoVITS-windows-package"
+      },
+      {
+        "id": "reazon-research/reazonspeech-nemo-v2",
+        "name": "reazon-research/reazonspeech-nemo-v2"
+      },
+      {
+        "id": "BioMistral/BioMistral-7B",
+        "name": "BioMistral/BioMistral-7B"
+      },
+      {
+        "id": "GnanaPrasath/ocr_tamil",
+        "name": "GnanaPrasath/ocr_tamil"
+      },
+      {
+        "id": "amazon/chronos-t5-base",
+        "name": "amazon/chronos-t5-base"
+      },
+      {
+        "id": "stabilityai/TripoSR",
+        "name": "stabilityai/TripoSR"
+      },
+      {
+        "id": "vikhyatk/moondream2",
+        "name": "vikhyatk/moondream2"
+      },
+      {
+        "id": "hubertsiuzdak/snac_24khz",
+        "name": "hubertsiuzdak/snac_24khz"
+      },
+      {
+        "id": "gorilla-llm/gorilla-openfunctions-v2-gguf",
+        "name": "gorilla-llm/gorilla-openfunctions-v2-gguf"
+      },
+      {
+        "id": "MoritzLaurer/bge-m3-zeroshot-v2.0",
+        "name": "MoritzLaurer/bge-m3-zeroshot-v2.0"
+      },
+      {
+        "id": "urchade/gliner_multi-v2.1",
+        "name": "urchade/gliner_multi-v2.1"
+      },
+      {
+        "id": "urchade/gliner_multi_pii-v1",
+        "name": "urchade/gliner_multi_pii-v1"
+      },
+      {
+        "id": "microsoft/Phi-3-mini-128k-instruct",
+        "name": "microsoft/Phi-3-mini-128k-instruct"
+      },
+      {
+        "id": "google/timesfm-1.0-200m",
+        "name": "google/timesfm-1.0-200m"
+      },
+      {
+        "id": "xinsir/anime-painter",
+        "name": "xinsir/anime-painter"
+      },
+      {
+        "id": "xinsir/controlnet-scribble-sdxl-1.0",
+        "name": "xinsir/controlnet-scribble-sdxl-1.0"
+      },
+      {
+        "id": "microsoft/kosmos-2.5",
+        "name": "microsoft/kosmos-2.5"
+      },
+      {
+        "id": "xinsir/controlnet-openpose-sdxl-1.0",
+        "name": "xinsir/controlnet-openpose-sdxl-1.0"
+      },
+      {
+        "id": "prov-gigapath/prov-gigapath",
+        "name": "prov-gigapath/prov-gigapath"
+      },
+      {
+        "id": "mistralai/Mistral-7B-v0.3",
+        "name": "mistralai/Mistral-7B-v0.3"
+      },
+      {
+        "id": "unsloth/mistral-7b-instruct-v0.3-bnb-4bit",
+        "name": "unsloth/mistral-7b-instruct-v0.3-bnb-4bit"
+      },
+      {
+        "id": "HURIDOCS/pdf-document-layout-analysis",
+        "name": "HURIDOCS/pdf-document-layout-analysis"
+      },
+      {
+        "id": "OpenGVLab/InternViT-300M-448px",
+        "name": "OpenGVLab/InternViT-300M-448px"
+      },
+      {
+        "id": "fuchenru/Trading-Hero-LLM",
+        "name": "fuchenru/Trading-Hero-LLM"
+      },
+      {
+        "id": "knowledgator/gliner-multitask-large-v0.5",
+        "name": "knowledgator/gliner-multitask-large-v0.5"
+      },
+      {
+        "id": "Qwen/Qwen2-0.5B",
+        "name": "Qwen/Qwen2-0.5B"
+      },
+      {
+        "id": "zer0int/CLIP-GmP-ViT-L-14",
+        "name": "zer0int/CLIP-GmP-ViT-L-14"
+      },
+      {
+        "id": "ZhengPeng7/BiRefNet",
+        "name": "ZhengPeng7/BiRefNet"
+      },
+      {
+        "id": "Alibaba-NLP/gte-multilingual-reranker-base",
+        "name": "Alibaba-NLP/gte-multilingual-reranker-base"
+      },
+      {
+        "id": "reazon-research/reazonspeech-k2-v2",
+        "name": "reazon-research/reazonspeech-k2-v2"
+      },
+      {
+        "id": "SmilingWolf/wd-eva02-large-tagger-v3",
+        "name": "SmilingWolf/wd-eva02-large-tagger-v3"
+      },
+      {
+        "id": "cmarkea/detr-layout-detection",
+        "name": "cmarkea/detr-layout-detection"
+      },
+      {
+        "id": "Comfy-Org/flux1-schnell",
+        "name": "Comfy-Org/flux1-schnell"
+      },
+      {
+        "id": "Qwen/Qwen2-VL-2B-Instruct",
+        "name": "Qwen/Qwen2-VL-2B-Instruct"
+      },
+      {
+        "id": "MrLight/dse-qwen2-2b-mrl-v1",
+        "name": "MrLight/dse-qwen2-2b-mrl-v1"
+      },
+      {
+        "id": "Qwen/Qwen2.5-1.5B",
+        "name": "Qwen/Qwen2.5-1.5B"
+      },
+      {
+        "id": "Qwen/Qwen2.5-14B-Instruct",
+        "name": "Qwen/Qwen2.5-14B-Instruct"
+      },
+      {
+        "id": "Qwen/Qwen2.5-32B-Instruct-GGUF",
+        "name": "Qwen/Qwen2.5-32B-Instruct-GGUF"
+      },
+      {
+        "id": "bartowski/Qwen2.5-14B-Instruct-GGUF",
+        "name": "bartowski/Qwen2.5-14B-Instruct-GGUF"
+      },
+      {
+        "id": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+        "name": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
+      },
+      {
+        "id": "UsefulSensors/moonshine",
+        "name": "UsefulSensors/moonshine"
+      },
+      {
+        "id": "openthaigpt/thai-trocr",
+        "name": "openthaigpt/thai-trocr"
+      },
+      {
+        "id": "gokaygokay/Flux-Game-Assets-LoRA-v2",
+        "name": "gokaygokay/Flux-Game-Assets-LoRA-v2"
+      },
+      {
+        "id": "PygmalionAI/Pygmalion-3-12B",
+        "name": "PygmalionAI/Pygmalion-3-12B"
+      },
+      {
+        "id": "gokaygokay/Flux-2D-Game-Assets-LoRA",
+        "name": "gokaygokay/Flux-2D-Game-Assets-LoRA"
+      },
+      {
+        "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "name": "Qwen/Qwen2.5-Coder-32B-Instruct"
+      },
+      {
+        "id": "Qwen/Qwen2.5-Coder-14B",
+        "name": "Qwen/Qwen2.5-Coder-14B"
+      },
+      {
+        "id": "vidore/colpali-v1.3",
+        "name": "vidore/colpali-v1.3"
+      },
+      {
+        "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
+        "name": "Snowflake/snowflake-arctic-embed-l-v2.0"
+      },
+      {
+        "id": "CISCai/Qwen2.5-Coder-32B-Instruct-SOTA-GGUF",
+        "name": "CISCai/Qwen2.5-Coder-32B-Instruct-SOTA-GGUF"
+      },
+      {
+        "id": "ibm-granite/granite-embedding-30m-english",
+        "name": "ibm-granite/granite-embedding-30m-english"
+      },
+      {
+        "id": "dima806/fairface_age_image_detection",
+        "name": "dima806/fairface_age_image_detection"
+      },
+      {
+        "id": "BSC-LT/ALIA-40b",
+        "name": "BSC-LT/ALIA-40b"
+      },
+      {
+        "id": "answerdotai/ModernBERT-base",
+        "name": "answerdotai/ModernBERT-base"
+      },
+      {
+        "id": "answerdotai/ModernBERT-large",
+        "name": "answerdotai/ModernBERT-large"
+      },
+      {
+        "id": "DavidAU/Llama-3.2-4X3B-MOE-Hell-California-Uncensored-10B-GGUF",
+        "name": "DavidAU/Llama-3.2-4X3B-MOE-Hell-California-Uncensored-10B-GGUF"
+      },
+      {
+        "id": "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct",
+        "name": "Alibaba-NLP/gme-Qwen2-VL-2B-Instruct"
+      },
+      {
+        "id": "DavidAU/Mistral-MOE-4X7B-Dark-MultiVerse-Uncensored-Enhanced32-24B-gguf",
+        "name": "DavidAU/Mistral-MOE-4X7B-Dark-MultiVerse-Uncensored-Enhanced32-24B-gguf"
+      },
+      {
+        "id": "physical-intelligence/fast",
+        "name": "physical-intelligence/fast"
+      },
+      {
+        "id": "Minthy/ToriiGate-v0.4-7B",
+        "name": "Minthy/ToriiGate-v0.4-7B"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+        "name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
+      },
+      {
+        "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+        "name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
+      },
+      {
+        "id": "AlicanKiraz0/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF",
+        "name": "AlicanKiraz0/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF"
+      },
+      {
+        "id": "Qwen/Qwen2.5-14B-Instruct-1M",
+        "name": "Qwen/Qwen2.5-14B-Instruct-1M"
+      },
+      {
+        "id": "deepvk/RuModernBERT-base",
+        "name": "deepvk/RuModernBERT-base"
+      },
+      {
+        "id": "uncensoredai/UncensoredLM-DeepSeek-R1-Distill-Qwen-14B",
+        "name": "uncensoredai/UncensoredLM-DeepSeek-R1-Distill-Qwen-14B"
+      },
+      {
+        "id": "calcuis/lumina-gguf",
+        "name": "calcuis/lumina-gguf"
+      },
+      {
+        "id": "onnx-community/Kokoro-82M-v1.0-ONNX",
+        "name": "onnx-community/Kokoro-82M-v1.0-ONNX"
+      },
+      {
+        "id": "TrustAI-lab/DeepNovel-7B-Roleplay",
+        "name": "TrustAI-lab/DeepNovel-7B-Roleplay"
+      },
+      {
+        "id": "arcinstitute/evo2_7b",
+        "name": "arcinstitute/evo2_7b"
+      },
+      {
+        "id": "google/siglip2-base-patch16-512",
+        "name": "google/siglip2-base-patch16-512"
+      },
+      {
+        "id": "GSAI-ML/LLaDA-8B-Base",
+        "name": "GSAI-ML/LLaDA-8B-Base"
+      },
+      {
+        "id": "Wan-AI/Wan2.1-T2V-1.3B",
+        "name": "Wan-AI/Wan2.1-T2V-1.3B"
+      },
+      {
+        "id": "calcuis/wan-gguf",
+        "name": "calcuis/wan-gguf"
+      }
+    ]
+  }
+}
